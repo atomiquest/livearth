@@ -1,0 +1,19 @@
+@font-face{font-family:Bebas;src:url(fonts/bebas-neue.woff) format("woff");font-display:swap}
+@font-face{font-family:Grotesk;src:url(fonts/space-grotesk.woff) format("woff");font-weight:700;font-display:swap}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;background:#dfe6ee;color:#fff6e3;font:700 15px/1.2 Grotesk,"Helvetica Neue",Arial,sans-serif;user-select:none;-webkit-user-select:none}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline-offset:-4px}
+#view:active{cursor:grabbing}
+header{position:fixed;left:max(20px,env(safe-area-inset-left));top:max(16px,env(safe-area-inset-top));padding:10px 16px 9px;background:#14161bd9;border-radius:6px;pointer-events:none}
+h1{margin:0;font:400 40px/.86 Bebas,Impact,sans-serif;letter-spacing:.01em}
+header p{margin:4px 0 0;font-size:13px;color:#ffd9cf}
+nav{position:fixed;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));display:flex;gap:8px;padding:4px max(16px,env(safe-area-inset-right)) 4px max(16px,env(safe-area-inset-left));overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+@media (min-width:860px){nav{justify-content:center}}
+button{flex:none;min-height:44px;padding:0 17px;border:0;border-radius:6px;background:#14161bd9;color:inherit;font:inherit;cursor:pointer}
+button:hover{background:#2a2d35}
+button:focus-visible{outline:3px solid #ff432d;outline-offset:2px}
+button[aria-pressed=true]{background:#d8301c;color:#fff}
+#wait{position:fixed;inset:auto 0 50% 0;margin:0;text-align:center;color:#2b2e35;font-size:17px}
+#wait[hidden]{display:none}
+.bare header,.bare nav{display:none}
